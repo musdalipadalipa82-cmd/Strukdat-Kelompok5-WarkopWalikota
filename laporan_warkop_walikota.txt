@@ -1,0 +1,24 @@
+========================================================================
+LAPORAN TUTUP KASIR - WARKOP WALIKOTA (KELOMPOK 5)
+Algoritma Sorting: Quick Sort Manual (Omzet Terbesar -> Terkecil)
+========================================================================
+Total Transaksi Lunas : 3 transaksi
+Total Porsi Terjual   : 6 porsi
+Total Omzet Harian    : Rp 90.000
+------------------------------------------------------------------------
+DAFTAR TRANSAKSI (DIURUTKAN DARI OMZET TERBESAR):
+------------------------------------------------------------------------
+1. Struk #1003 | Citra | 2 porsi | Omzet: Rp 36.000 | Status: Selesai Disajikan
+     - Pisang Epe Cokelat Keju x2 (Rp 36.000)
+2. Struk #1001 | Ani | 2 porsi | Omzet: Rp 30.000 | Status: Menunggu di Dapur
+     - Kopi Susu Gula Aren x2 (Rp 30.000)
+3. Struk #1002 | Budi | 2 porsi | Omzet: Rp 24.000 | Status: Menunggu di Dapur
+     - Es Teh Tarik x2 (Rp 24.000)
+------------------------------------------------------------------------
+SISA STOK KATALOG MENU (URUT KODE MENU ASC):
+------------------------------------------------------------------------
+- [101] Jalangkote (isi 3) (Makanan) | Rp 10.000 | Sisa Stok: 12 porsi
+- [102] Es Teh Tarik (Minuman) | Rp 12.000 | Sisa Stok: 6 porsi
+- [104] Kopi Susu Gula Aren (Minuman) | Rp 15.000 | Sisa Stok: 8 porsi
+- [107] Pisang Epe Cokelat Keju (Makanan) | Rp 18.000 | Sisa Stok: 3 porsi
+========================================================================
